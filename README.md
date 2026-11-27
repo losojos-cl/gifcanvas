@@ -6,9 +6,9 @@ Sin Node, sin backend, sin build step.
 
 ## Demo
 
-**https://nicolasvenegas.github.io/gifcanvas/**
+**https://losojos-cl.github.io/gifcanvas/**
 
-Se sirve directamente desde GitHub Pages (rama `main`, raíz del repo). La exportación MP4 requiere un navegador con WebCodecs H.264 (Chrome/Edge).
+Publicado por la organización **losojos-cl** desde GitHub Pages (rama `main`, raíz del repo). La exportación MP4 requiere un navegador con WebCodecs H.264 (Chrome/Edge).
 
 ## Requisitos
 
